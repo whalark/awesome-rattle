@@ -19,6 +19,7 @@ A community guide to [Rattle](https://github.com/anthropics/rattle), Anthropic�
 ## Community projects
 
 - [Bob](https://github.com/Bndrwe/bob) — A scriptable 3D modeling and path-tracing engine written in Rattle. Start with a sample scene or inspect the geometry checks in the source.
+- [ratio](https://github.com/xuckless/ratio) — An experimental async I/O runtime with stackless tasks on work-stealing workers, over a standalone C driver with io_uring, kqueue and IOCP backends. Read the proved task and op lifecycles in `src/lifecycle.rt`, or the driver's language-neutral contract in `sys/CONTRACT.md`.
 
 ## Contributing
 
