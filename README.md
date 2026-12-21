@@ -19,6 +19,8 @@ A community guide to [Rattle](https://github.com/anthropics/rattle), Anthropic�
 ## Community projects
 
 - [Bob](https://github.com/Bndrwe/bob) — A scriptable 3D modeling and path-tracing engine written in Rattle. Start with a sample scene or inspect the geometry checks in the source.
+- [rattle-graph](https://github.com/0xR3da/rattle-graph) — See why a proposed shortest-path contract needs a hop count to rule out unreachable zero-weight cycles.
+- [rattle-linalg](https://github.com/0xR3da/rattle-linalg) — Compare exact and floating-point solver proposals on a matrix that becomes singular when rounded.
 
 ## Contributing
 
