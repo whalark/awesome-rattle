@@ -19,6 +19,8 @@ A community guide to [Rattle](https://github.com/anthropics/rattle), Anthropic�
 ## Community projects
 
 - [Bob](https://github.com/Bndrwe/bob) — A scriptable 3D modeling and path-tracing engine written in Rattle. Start with a sample scene or inspect the geometry checks in the source.
+- [rattle-graph](https://github.com/0xR3da/rattle-graph) — Proves when a compressed sparse row exists and how many outgoing edges it contains.
+- [rattle-linalg](https://github.com/0xR3da/rattle-linalg) — Proves that widening from `u8` to `u32` gives exact two-element dot products and 2×2 matrix-vector products.
 
 ## Contributing
 
